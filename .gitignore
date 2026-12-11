@@ -1,0 +1,8 @@
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ignore uploaded test files in TP 06, keep folder & .htaccess
+tp06-upload/uploads/*
+!tp06-upload/uploads/.gitkeep
+!tp06-upload/uploads/.htaccess
